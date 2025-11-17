@@ -1,0 +1,25 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start: App (http-server)",
+      "type": "shell",
+      "command": "npm run start",
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Cypress: Open",
+      "type": "shell",
+      "command": "npx cypress open",
+      "problemMatcher": []
+    },
+    {
+      "label": "Cypress: Run Headless",
+      "type": "shell",
+      "command": "npx cypress run",
+      "problemMatcher": []
+    }
+  ]
+}
+    
